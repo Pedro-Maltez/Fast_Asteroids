@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=ContadorVidas
+comment1.params=
+comment1.target=ContadorVidas()
+comment2.params=
+comment2.target=void\ perderVida()
+comment3.params=
+comment3.target=void\ ganharVida()
+comment4.params=
+comment4.target=int\ getVidas()
+comment5.params=
+comment5.target=void\ atualizarImagem()
+numComments=6
